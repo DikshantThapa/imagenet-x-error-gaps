@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this deposit, please cite it.
+title: "ImageNet-X error ratios and gaps: predictions, code and derived results"
+authors:
+  - family-names: Thapa
+    given-names: Dikshant Bikram
+    affiliation: Kathmandu University
+license: MIT

@@ -1,0 +1,19 @@
+{
+ "title": "ImageNet-X error ratios and gaps: predictions, code and derived results",
+ "upload_type": "software",
+ "description": "Per-image predictions of 18 public ImageNet classifiers, analysis code, dated protocol files and derived results for a study of the sensitivity of ImageNet-X error ratios and gaps to labels and evaluation view.",
+ "creators": [
+  {
+   "name": "Thapa, Dikshant Bikram",
+   "affiliation": "Kathmandu University"
+  }
+ ],
+ "license": "MIT",
+ "keywords": [
+  "ImageNet-X",
+  "model evaluation",
+  "error analysis",
+  "bootstrap"
+ ],
+ "access_right": "open"
+}
