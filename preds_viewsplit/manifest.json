@@ -1,0 +1,13 @@
+{
+ "timm": "1.0.30",
+ "torch": "2.11.0+cu130",
+ "sha256": {
+  "preds_viewsplit/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k.r224_f1000.csv": "7d0fc612f3d81e115df28e89ce5577f52516d3c9c3ecb82dd4893d3b8768d277",
+  "preds_viewsplit/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k.r448_f1000.csv": "0b5640ba72505a48cd0c03928eae50e9891a72e37469a4da3aab192e18ac7400",
+  "preds_viewsplit/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k.r448_f875.csv": "bf53fcefeff7e4369f2814f9438444e39d8b03482f06458d4876737339beb633",
+  "preds_viewsplit/labels.csv": "85336be2cd9a9e744ae5c9c5ea4620fd29a2aaef7aad0e081810ea46d0267e82",
+  "preds_viewsplit/vit_base_patch16_224.augreg_in21k_ft_in1k.r224_f1000.csv": "b4904173316ec406129de9549e007431951428d005ecc103d3ba273d04530107",
+  "preds_viewsplit/vit_base_patch16_224.augreg_in21k_ft_in1k.r448_f1000.csv": "560dcbffb3ed7b90bcc77c5fe4ca140fcc7f34a7a2a2ef5200383da3276c3236",
+  "preds_viewsplit/vit_base_patch16_224.augreg_in21k_ft_in1k.r448_f875.csv": "67abbfd103a0b89ca4830bf6a8bd7acf7c7507859d81b5c7c6b6f3c1aeb3f12a"
+ }
+}

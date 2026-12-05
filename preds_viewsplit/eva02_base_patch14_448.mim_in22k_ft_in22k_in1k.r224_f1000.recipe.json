@@ -1,0 +1,14 @@
+{
+ "model": "eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+ "n": 50000,
+ "view": "Compose(\n    Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.48145466, 0.4578275, 0.40821073), std=(0.26862954, 0.26130258, 0.27577711))\n)",
+ "cfg": {
+  "input_size": "(3, 448, 448)",
+  "interpolation": "bicubic",
+  "mean": "(0.48145466, 0.4578275, 0.40821073)",
+  "std": "(0.26862954, 0.26130258, 0.27577711)",
+  "crop_pct": "1.0",
+  "crop_mode": "squash"
+ },
+ "torch": "2.11.0+cu130"
+}

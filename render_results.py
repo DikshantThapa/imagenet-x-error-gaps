@@ -57,6 +57,16 @@ if os.path.exists(f"{res}_matched/paired_changes.csv"):
             _r = _m[(_m.regime == _rg) & (_m.factor == _f)].iloc[0]
             for _k, _c in (("Gap", "d_gap"), ("Lr", "d_logratio")):
                 add(f"mv{_p}{_n}{_k}", f2(_r[_c])); add(f"mv{_p}{_n}{_k}lo", f2(_r[_c + "_lo"])); add(f"mv{_p}{_n}{_k}hi", f2(_r[_c + "_hi"]))
+if os.path.exists("results_viewsplit/viewsplit_cells.csv"):
+    _vc = pd.read_csv("results_viewsplit/viewsplit_cells.csv"); _vt = pd.read_csv("results_viewsplit/viewsplit_contrasts.csv")
+    for _i, _nm in enumerate(("LoA", "LoB", "HiA", "HiB")):
+        _r = _vc.iloc[_i]; add(f"vs{_nm}Gap", f2(_r.d_gap)); add(f"vs{_nm}Gaplo", f2(_r.d_gap_lo)); add(f"vs{_nm}Gaphi", f2(_r.d_gap_hi)); add(f"vs{_nm}Lr", f2(_r.d_logratio)); add(f"vs{_nm}Lrlo", f2(_r.d_logratio_lo)); add(f"vs{_nm}Lrhi", f2(_r.d_logratio_hi)); add(f"vs{_nm}ErrOld", f1(100 * _r.err_old)); add(f"vs{_nm}ErrNew", f1(100 * _r.err_new))
+    for _i, _nm in enumerate(("ResA", "ResB", "FovA", "FovB")):
+        _r = _vt.iloc[_i]; add(f"vs{_nm}Diff", f2(_r.d_gap_diff)); add(f"vs{_nm}lo", f2(_r.lo)); add(f"vs{_nm}hi", f2(_r.hi)); add(f"vs{_nm}P", f"{_r.p_holm:.4f}" if _r.p_holm < 0.001 else f"{_r.p_holm:.2f}")
+    add("vsVerdict", open("results_viewsplit/viewsplit_verdict.txt").read().strip())
+    for _mm, _t in (("vit_base_patch16_224.augreg_in21k_ft_in1k", "Vit"), ("eva02_base_patch14_448.mim_in22k_ft_in22k_in1k", "Eva")):
+        for _res_, _f_, _nm in ((224, 1000, "LoB"), (448, 875, "HiA"), (448, 1000, "HiB")):
+            _q = pd.read_csv(f"preds_viewsplit/{_mm}.r{_res_}_f{_f_}.csv"); add(f"vsTop{_t}{_nm}", f"{100 * (_q.label == _q.pred).mean():.2f}")
 _pm = pd.read_csv(f"{res}/per_model_factor.csv")
 for _f, _n in (("color", "Color"), ("shape", "Shape")):
     _r = _pm[(_pm.model == "siglip2_b16_webli") & (_pm.factor == _f)].iloc[0]
@@ -74,7 +84,7 @@ if all(os.path.exists(v) for v in _SV.values()):
     for _rg, _p in (("A_supervised_1k", "Sup"), ("A2_in21k_pretrained", "Lp"), ("B_zeroshot", "Zs")): add("nCore" + _p, int((_core.regime == _rg).sum()))
     _rows = [f"{_n} & {int(_P[_n].sum())} & {int(_P[_P.claim == 'remaining_penalty'][_n].sum())} & {int(_P[_P.claim == 'persistent_both'][_n].sum())} & {int(_P[_P.claim == 'decrease_signed_gap'][_n].sum())} \\\\" for _n in _SV]
     _rows.append(f"\\textbf{{supported in every listed run}} & {len(_core)} & {int((_core.claim == 'remaining_penalty').sum())} & {int((_core.claim == 'persistent_both').sum())} & {int((_core.claim == 'decrease_signed_gap').sum())} \\\\\\\\")
-    open(PD + "/tab_survival.tex", "w").write("\\begin{table}[t]\\centering\\small\\caption{Claims supported in the main analysis and still supported in each run, by claim type.}\\label{tab:survival}\\begin{tabular}{@{}lrrrr@{}}\\toprule Run & All & Penalty & Both & Gap  \\\\\\midrule " + " ".join(_rows) + "\\bottomrule\\end{tabular}\\end{table}\n")
+    open(PD + "/tab_survival.tex", "w").write("\\begin{table}[t]\\centering\\footnotesize\\setlength{\\tabcolsep}{3pt}\\caption{Claims supported in the main analysis and still supported in each run, by claim type.}\\label{tab:survival}\\begin{tabular}{@{}lrrrr@{}}\\toprule Run & All & Penalty & Both & Gap  \\\\\\midrule " + " ".join(_rows) + "\\bottomrule\\end{tabular}\\end{table}\n")
     _t = open(PD + "/tab_survival.tex").read().replace("\\\\\\\\bottomrule", "\\\\\\bottomrule"); open(PD + "/tab_survival.tex", "w").write(_t)
 if os.path.exists(f"{res}_altpairs/year_trend.csv"):
     _y = pd.read_csv(f"{res}_altpairs/year_trend.csv"); _y = _y[_y.year == "arch_year"]
