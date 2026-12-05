@@ -1,0 +1,16 @@
+{
+ "alexnet.tv_in1k.csv": "8ef7737797cb24da11f6068704a04850be2a2b8b8c27f5ff9aaac5ae842d4f0c",
+ "clip_b16_openai.csv": "04e6b3e0420343839ee347326a6bac94dfa0df8620f349b807b83a764167711f",
+ "clip_l14_openai.csv": "eb9295fc95a3ab565fa2bd222c0ceefd81eafa08464b7d2832f984d459df998c",
+ "convnext_base.fb_in1k.csv": "60a7dd5b456744e2fa140e73a41f978b93325ee3462dbb4748e2237d0343be34",
+ "deit_base_patch16_224.fb_in1k.csv": "751d95b8892807cc6798915d62cd816091fc77ec8df95588c753c15f1df31354",
+ "densenet121.tv_in1k.csv": "1ffcf1a0b7d7c67299a531420a8ba6963f5a421ca7c3970772f8a8e5b2917790",
+ "efficientnet_b0.ra_in1k.csv": "59b967e2ddc18240fc301699aec8596d20a406eb8b44f8837ea667e67b280534",
+ "eva02_base_patch14_448.mim_in22k_ft_in22k_in1k.csv": "0b5640ba72505a48cd0c03928eae50e9891a72e37469a4da3aab192e18ac7400",
+ "labels.csv": "85336be2cd9a9e744ae5c9c5ea4620fd29a2aaef7aad0e081810ea46d0267e82",
+ "resnet50.tv_in1k.csv": "b5297a45b70e7c2afa306882a894c5c6d7875bbf004da296e6b5303fe9955c51",
+ "siglip2_b16_webli.csv": "4ed0b2ed3db2ff358d0c6d42984de3b942a5cef8475c6e6214342218dac6a5e4",
+ "swin_base_patch4_window7_224.ms_in1k.csv": "1a46e71efd3a4d75829e3fa728fb3fa5c6e4485344b3b0019cb457661f1a6ab9",
+ "vgg16.tv_in1k.csv": "8555c7868aff5e1df3441ce49862553e595ac1694eceb1f1f449d20d4829360d",
+ "vit_base_patch16_224.augreg_in21k_ft_in1k.csv": "a3967ad218539b05ece5e5375bbc32cdd3f02c84eb112b81bce80c9cd42a99fe"
+}

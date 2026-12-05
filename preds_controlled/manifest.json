@@ -1,0 +1,16 @@
+{
+ "timm": "1.0.30",
+ "torch": "2.11.0+cu130",
+ "sha256": {
+  "preds_controlled/convnext_base.fb_in22k_ft_in1k.csv": "88c4b70d5fb220124a7e9a5a898141810f1696122a9e850048e486baad80db2e",
+  "preds_controlled/labels.csv": "85336be2cd9a9e744ae5c9c5ea4620fd29a2aaef7aad0e081810ea46d0267e82",
+  "preds_controlled/resnet50.a1_in1k.csv": "50f39cb7b5e53ec60569c28c9f959c2d988257794d5670cf6882aec9bb07ca1f",
+  "preds_controlled/resnet50.tv2_in1k.csv": "fab03b44a6fc5ebc0f429ee45535dbc300e8b0742893f55819b20918dd5a060f",
+  "preds_controlled/swin_base_patch4_window7_224.ms_in22k_ft_in1k.csv": "4b011a1f5f7bd7ced391220b4db1b3e11254e904f705f516c85047ce4beddcb4",
+  "preds_controlled/vit_base_patch16_224.orig_in21k_ft_in1k.csv": "e07b0dbcc192daaeb2642b44731cb958ee9631d71e5f683e0eb2c0700a92acd6",
+  "preds_controlled_matched/labels.csv": "85336be2cd9a9e744ae5c9c5ea4620fd29a2aaef7aad0e081810ea46d0267e82",
+  "preds_controlled_matched/resnet50.a1_in1k.csv": "6c7f480f5dfface874f103b1f8d0630ec7d612a5194c998b8ba6951edaee6847",
+  "preds_controlled_matched/resnet50.tv2_in1k.csv": "c323a03c5bf4f27629e79f3d62eae326115a8a27246b0c65a16d0f188356461c",
+  "preds_controlled_matched/resnet50.tv_in1k.csv": "b5297a45b70e7c2afa306882a894c5c6d7875bbf004da296e6b5303fe9955c51"
+ }
+}

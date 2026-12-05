@@ -1,0 +1,14 @@
+model,display,regime,arch_year,weight_year,pretrain,notes,endpoint
+alexnet.tv_in1k,AlexNet,A_supervised_1k,2012,2017,IN-1k only,torchvision IMAGENET1K_V1 weights (re-trained recipe; weight year = torchvision release),old
+vgg16.tv_in1k,VGG-16,A_supervised_1k,2014,2017,IN-1k only,torchvision,
+resnet50.tv_in1k,ResNet-50,A_supervised_1k,2015,2017,IN-1k only,torchvision V1 weights,
+densenet121.tv_in1k,DenseNet-121,A_supervised_1k,2016,2017,IN-1k only,torchvision,
+efficientnet_b0.ra_in1k,EfficientNet-B0,A_supervised_1k,2019,2021,IN-1k only,timm RandAugment recipe,
+deit_base_patch16_224.fb_in1k,DeiT-B,A_supervised_1k,2020,2021,IN-1k only,FB weights,
+swin_base_patch4_window7_224.ms_in1k,Swin-B,A_supervised_1k,2021,2021,IN-1k only,MS weights,
+convnext_base.fb_in1k,ConvNeXt-B,A_supervised_1k,2022,2022,IN-1k only,FB weights,new
+vit_base_patch16_224.augreg_in21k_ft_in1k,ViT-B/16,A2_in21k_pretrained,2020,2021,IN-21k then IN-1k,AugReg,old
+eva02_base_patch14_448.mim_in22k_ft_in22k_in1k,EVA02-B,A2_in21k_pretrained,2023,2023,MIM IN-22k then IN-22k then IN-1k,448px,new
+clip_b16_openai,CLIP ViT-B/16,B_zeroshot,2021,2021,WIT-400M (no ImageNet-1k head),80 OpenAI templates,old
+clip_l14_openai,CLIP ViT-L/14,B_zeroshot,2021,2021,WIT-400M (no ImageNet-1k head),descriptive only,
+siglip2_b16_webli,SigLIP 2 ViT-B/16,B_zeroshot,2025,2025,WebLI (no ImageNet-1k head),open_clip ViT-B-16-SigLIP2,new

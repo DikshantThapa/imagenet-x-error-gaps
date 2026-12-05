@@ -1,0 +1,8 @@
+{
+ "model": "siglip2_b16_webli",
+ "n": 50000,
+ "recipe": "open_clip native preprocess: Compose(\n    Resize(size=(224, 224), interpolation=bicubic, max_size=None, antialias=True)\n    MaybeConvertMode()\n    MaybeToTensor()\n    Normalize(mean=(0.5, 0.5, 0.5), std=(0.5, 0.5, 0.5))\n)",
+ "cfg": {},
+ "device": "cuda",
+ "torch": "2.11.0+cu130"
+}
